@@ -12,7 +12,7 @@ python/train_dqn.py          Double DQN offline, chỉ cần NumPy
 python/check_parity.py       so kết quả Python ↔ JS trên 100 ca test (cần Node.js)
 tools/parity_check.js        phần JS của phép so khớp
 ```
-
+https://ducphuoc2408.github.io/Autonomous-flying-car-landing-simulator-by-RL-/
 ## Quy trình huấn luyện
 
 ### 1. Chuẩn bị
